@@ -5,17 +5,17 @@ import caseStudies from '@/data/caseStudies';
 export default function CaseStudies() {
   return (
     <Layout>
-      <main className="font-body bg-background text-text-light min-h-screen py-20">
-        <div className="container mx-auto px-6">
-          <header className="mb-14 text-center">
-            <p className="text-sm uppercase tracking-[0.3em] text-secondary mb-2">Work</p>
-            <h1 className="text-5xl font-heading text-white">Case Studies</h1>
-            <p className="text-text-light max-w-2xl mx-auto mt-4">
+      <main className="font-body bg-background text-text-light min-h-screen py-16 sm:py-20">
+        <div className="container mx-auto px-4 sm:px-6">
+          <header className="mb-10 sm:mb-14 text-center">
+            <p className="text-xs sm:text-sm uppercase tracking-[0.3em] text-secondary mb-2 sm:mb-3">Work</p>
+            <h1 className="text-3xl sm:text-4xl md:text-5xl font-heading text-white">Case Studies</h1>
+            <p className="text-sm sm:text-base text-text-light max-w-2xl mx-auto mt-3 sm:mt-4">
               Enterprise UI, accessibility-first experiences, and cloud-native products delivered for T-Mobile, NJ Health, Barclays, and more.
             </p>
           </header>
 
-          <div className="grid gap-8 lg:grid-cols-2">
+          <div className="grid gap-4 sm:gap-6 md:gap-8 grid-cols-1 md:grid-cols-2">
             {caseStudies.map((item) => (
               <Link
                 key={item.slug}

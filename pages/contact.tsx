@@ -29,23 +29,23 @@ export default function Contact() {
   };
 
   return (
-    <main className="font-body bg-background text-text-light min-h-screen flex items-center justify-center p-8">
+    <main className="font-body bg-background text-text-light min-h-screen flex items-center justify-center p-4 sm:p-8">
       <AnimatePresence>
         {showToast && (
           <motion.div
-            className="fixed top-6 left-1/2 -translate-x-1/2 z-50 bg-secondary text-black px-6 py-4 rounded-full shadow-lg shadow-secondary/20 flex items-center gap-3"
+            className="fixed top-4 left-4 right-4 sm:top-6 sm:left-1/2 sm:-translate-x-1/2 z-50 bg-secondary text-black px-4 sm:px-6 py-3 sm:py-4 rounded-full shadow-lg shadow-secondary/20 flex items-center gap-2 sm:gap-3 text-sm sm:text-base"
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
             transition={{ duration: 0.4 }}
           >
-            <span className="text-xl">✓</span>
+            <span className="text-lg sm:text-xl">✓</span>
             <span className="font-semibold">Message sent successfully!</span>
           </motion.div>
         )}
       </AnimatePresence>
       <motion.div
-        className="relative bg-gray-900 p-10 rounded-xl w-full max-w-lg"
+        className="relative rounded-3xl border border-white/10 bg-white/5 backdrop-blur-sm p-6 sm:p-10 w-full max-w-lg"
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.5 }}

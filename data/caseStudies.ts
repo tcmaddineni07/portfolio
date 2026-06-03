@@ -18,7 +18,7 @@ const caseStudies: CaseStudyData[] = [
     title: 'Sophie AI Digital Human Assistant',
     industry: 'Telecom & AI',
     summary:
-      'Built a real-time conversational UI for T-Mobile with React, TypeScript, UneeQ SDK, Azure Speech Services, and WebRTC.',
+      'Built a real-time conversational UI for T-Mobile with Figma, React, TypeScript, UneeQ SDK, Azure Speech Services, and WebRTC.',
     timeline: 'Jul 2025 – Present',
     role: 'Senior UI/UX Engineer',
     challenge:
@@ -30,7 +30,7 @@ const caseStudies: CaseStudyData[] = [
       '40% reduction in recognition latency',
       '95%+ mobile usability across iOS Safari',
     ],
-    focus: ['React', 'Azure Speech', 'WebRTC', 'Conversational AI', 'UneeQ SDK'],
+    focus: ['Figma', 'React', 'Azure Speech', 'WebRTC', 'Conversational AI', 'UneeQ SDK'],
     metrics: ['Dual speech recognition', 'Real-time status tracking', 'Mobile-first accessibility'],
   },
   {
@@ -70,7 +70,7 @@ const caseStudies: CaseStudyData[] = [
       '30% faster load times',
       '100K+ records rendered efficiently',
     ],
-    focus: ['React', 'GraphQL', 'WCAG 2.1', 'AG Grid', 'Docker'],
+    focus: ['Figma', 'React',  'GraphQL', 'WCAG 2.1', 'AG Grid', 'Docker'],
     metrics: ['HIPAA compliance', 'Data virtualization', 'Accessible UX'],
   },
   {

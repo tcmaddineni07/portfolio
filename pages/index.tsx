@@ -1,4 +1,5 @@
-import { motion } from 'framer-motion';
+// Motion library removed for lightweight CSS transitions
+
 import Link from 'next/link';
 import Layout from '@/components/Layout';
 import caseStudies from '@/data/caseStudies';
@@ -21,37 +22,25 @@ export default function Home() {
         <section className="relative h-screen flex items-center overflow-hidden">
           <div className="absolute inset-0 bg-gradient-to-br from-[#02040f] via-primary to-[#090c1c]" />
           <div className="absolute inset-0 opacity-30 bg-[radial-gradient(circle_at_top_left,_rgba(212,175,55,0.18),_transparent_20%),radial-gradient(circle_at_bottom_right,_rgba(0,229,192,0.18),_transparent_30%)]" />
-          <div className="relative z-10 container mx-auto px-6 py-24">
+          <div className="relative z-10 container mx-auto px-4 sm:px-6 py-12 sm:py-24">
             <div className="max-w-3xl">
-              <motion.p
-                className="text-sm uppercase tracking-[0.3em] text-secondary mb-4"
-                animate={{ opacity: [0, 1] }}
-                transition={{ duration: 1 }}
-              >
+              <p className="text-xs sm:text-sm uppercase tracking-[0.3em] text-secondary mb-3 sm:mb-4">
                 Senior UI/UX Engineer • React, Angular, Azure, AI
-              </motion.p>
-              <motion.h1
-                className="text-5xl md:text-6xl font-heading text-white leading-tight mb-6"
-                animate={{ y: [20, 0] }}
-                transition={{ duration: 0.8 }}
-              >
+              </p>
+              <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-heading text-white leading-tight mb-4 sm:mb-6">
                 Thrinath Maddineni
-              </motion.h1>
-              <motion.p
-                className="text-xl md:text-2xl text-text-light max-w-2xl mb-8"
-                animate={{ opacity: [0, 1] }}
-                transition={{ duration: 1.2 }}
-              >
+              </h1>
+              <p className="text-sm sm:text-lg md:text-xl text-text-light max-w-2xl mb-6 sm:mb-8">
                 I build accessible, enterprise-grade UI/UX experiences for AI, fintech, healthcare, and telecom using React, TypeScript, Angular, Microsoft Azure, Figma, wireframing, and Adobe XD.
-              </motion.p>
-              <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-4 mb-10">
+              </p>
+              <div className="grid gap-3 sm:gap-4 grid-cols-1 sm:grid-cols-2 md:grid-cols-4 mb-8 sm:mb-10">
                 {[
                   { label: '40%', value: 'API reduction' },
                   { label: '50%', value: 'Engagement boost' },
                   { label: '30%', value: 'Faster load times' },
                   { label: 'WCAG', value: '2.1 AA compliance' },
                 ].map((item) => (
-                  <div key={item.label} className="rounded-3xl border border-gray-800 bg-black/60 p-5">
+                  <div key={item.label} className="rounded-3xl border border-white/10 bg-white/5 backdrop-blur-sm p-5 transition-transform transform hover:-translate-y-1 hover:shadow-xl hover:shadow-secondary/20">
                     <p className="text-3xl font-heading text-secondary">{item.label}</p>
                     <p className="text-sm text-text-light mt-2">{item.value}</p>
                   </div>
@@ -69,31 +58,30 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="py-20 container mx-auto px-6">
-          <div className="mb-12 text-center">
-            <p className="text-sm uppercase tracking-[0.3em] text-secondary mb-2">Core expertise</p>
-            <h2 className="text-4xl font-heading text-white">Skills & technology focus</h2>
+        <section className="py-12 sm:py-20 container mx-auto px-4 sm:px-6">
+          <div className="mb-8 sm:mb-12 text-center">
+            <p className="text-xs sm:text-sm uppercase tracking-[0.3em] text-secondary mb-2 sm:mb-3">Core expertise</p>
+            <h2 className="text-3xl sm:text-4xl font-heading text-white">Skills & technology focus</h2>
           </div>
-          <div className="grid gap-6 md:grid-cols-3">
+          <div className="grid gap-4 sm:gap-6 grid-cols-1 sm:grid-cols-2 md:grid-cols-3">
             {skills.map((skill) => (
-              <motion.div
+              <div
                 key={skill.label}
                 className="rounded-3xl border border-white/10 bg-white/5 backdrop-blur-sm p-8 transition-transform transform will-change-transform hover:-translate-y-3 hover:scale-[1.01] hover:shadow-xl hover:shadow-secondary/30"
-                whileHover={{ y: -6 }}
-              >
+                              >
                 <h3 className="text-2xl font-heading text-secondary mb-3">{skill.label}</h3>
                 <p className="text-text-light">{skill.detail}</p>
-              </motion.div>
+              </div>
             ))}
           </div>
         </section>
 
-        <section className="pb-20 container mx-auto px-6">
-          <div className="mb-12 text-center">
-            <p className="text-sm uppercase tracking-[0.3em] text-secondary mb-2">Featured work</p>
-            <h2 className="text-4xl font-heading text-white">Recent case studies</h2>
+        <section className="pb-12 sm:pb-20 container mx-auto px-4 sm:px-6">
+          <div className="mb-8 sm:mb-12 text-center">
+            <p className="text-xs sm:text-sm uppercase tracking-[0.3em] text-secondary mb-2 sm:mb-3">Featured work</p>
+            <h2 className="text-3xl sm:text-4xl font-heading text-white">Recent case studies</h2>
           </div>
-          <div className="grid gap-8 lg:grid-cols-3">
+          <div className="grid gap-4 sm:gap-6 md:gap-8 grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
             {caseStudies.slice(0, 3).map((item) => (
               <Link
                 key={item.slug}

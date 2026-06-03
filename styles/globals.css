@@ -2,4 +2,29 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Custom utilities can be added here */
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-background text-text-light antialiased;
+  background-image:
+    radial-gradient(circle at top left, rgba(212,175,55,0.16), transparent 20%),
+    radial-gradient(circle at bottom right, rgba(0,229,192,0.16), transparent 24%);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+*::selection {
+  background: rgba(212,175,55,0.32);
+  color: #0b0f16;
+}
+
+body, button, input, textarea, select {
+  font-family: 'Inter', sans-serif;
+}
+
